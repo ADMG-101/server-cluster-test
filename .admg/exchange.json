@@ -4,7 +4,7 @@
     "id": "admg-101.server-cluster-test",
     "type": "server-listing",
     "title": "Hoenn and Kanto cluster test",
-    "summary": "Two Emerald Expansion servers sharing one save store, for testing travel between servers. Saves here are for testing only.",
+    "summary": "Emerald Expansion servers for Hoenn and Kanto that share one save store, for testing travel between servers. Saves here are for testing only.",
     "categories": [
       "multiplayer"
     ]
@@ -22,7 +22,12 @@
       {
         "id": "kanto-1",
         "name": "Kanto",
-        "keySha256": "bdb76690179c19361d9fd8fc2827de91eeda8f2210ddc09f705202767a194139"
+        "keySha256": "d667dbaa5104eb032cdede5d35763a3ce5c62c5c46b8aa42ab0ce54271b67a89"
+      },
+      {
+        "id": "kanto-local",
+        "name": "Kanto local test",
+        "keySha256": "ef2b3445a91b50c392437a3cda15b27acb4382928435ddb99725f4007546f5d6"
       }
     ]
   }
